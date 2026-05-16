@@ -1,0 +1,11 @@
+[2026-05-16T10:55:20.211Z] INFO: Fetching depots
+[2026-05-16T10:55:20.398Z] ERROR: Request failed with status code 401
+[2026-05-16T11:02:36.935Z] INFO: Fetching depots
+[2026-05-16T11:02:37.532Z] ERROR: Request failed with status code 401
+[2026-05-16T11:04:22.531Z] ERROR: fetchDepots is not a function
+[2026-05-16T11:06:41.898Z] ERROR: Request failed with status code 401
+[2026-05-16T11:38:27.830Z] INFO: Depot 1 -> Max Impact 148
+[2026-05-16T11:38:27.832Z] INFO: Depot 2 -> Max Impact 194
+[2026-05-16T11:38:27.833Z] INFO: Depot 3 -> Max Impact 207
+[2026-05-16T11:38:27.833Z] INFO: Depot 4 -> Max Impact 176
+[2026-05-16T12:04:08.945Z] ERROR: Request failed with status code 401
